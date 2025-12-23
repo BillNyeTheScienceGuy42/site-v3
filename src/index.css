@@ -84,12 +84,14 @@ a {
 .nav-logo {
     height: 55px;
     margin-left: 40px;
-    transition: transform 0.3s ease;
+    transition: transform 1.3s ease;
+    
+}
+.nav-logo:hover {
+    transform: rotate(360deg);
 }
 
-.nav-logo:hover {
-    transform: scale(1.05);
-}
+
 
 .nav-links {
     display: flex;
@@ -383,6 +385,15 @@ body {
     }
     50% {
         transform: translateY(-15px);
+    }
+}
+
+@keyframes logo-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
     }
 }
 
